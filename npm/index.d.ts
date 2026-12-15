@@ -42,9 +42,11 @@ declare module '@apiverve/ibanvalidator' {
       expectedCheckDigits: null | string;
       isSEPA:              boolean | null;
       isQRIBAN:            boolean | null;
+      checks:              Checks;
       isEU:                boolean | null;
       isEEA:               boolean | null;
-      checks:              Checks;
+      bankName:            null | string;
+      bic:                 null | string;
   }
   
   interface Checks {
