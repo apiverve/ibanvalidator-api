@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_ibanvalidator: ^1.2.7
+  apiverve_ibanvalidator: ^1.2.8
 ```
 
 Then run:
@@ -69,15 +69,17 @@ void main() async {
     "expectedCheckDigits": "29",
     "isSEPA": true,
     "isQRIBAN": false,
-    "isEU": false,
-    "isEEA": false,
     "checks": {
       "country": true,
       "length": true,
       "format": true,
       "checksum": true,
       "nationalCheckDigits": null
-    }
+    },
+    "isEU": false,
+    "isEEA": false,
+    "bankName": "NATIONAL WESTMINSTER BANK PLC",
+    "bic": "NWBKGB2L"
   }
 }
 ```

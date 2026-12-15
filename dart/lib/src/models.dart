@@ -73,9 +73,11 @@ class IbanvalidatorData {
   String? expectedCheckDigits;
   bool? isSEPA;
   bool? isQRIBAN;
+  IbanvalidatorDataChecks? checks;
   bool? isEU;
   bool? isEEA;
-  IbanvalidatorDataChecks? checks;
+  String? bankName;
+  String? bic;
 
   IbanvalidatorData({
     this.iban,
@@ -95,9 +97,11 @@ class IbanvalidatorData {
     this.expectedCheckDigits,
     this.isSEPA,
     this.isQRIBAN,
+    this.checks,
     this.isEU,
     this.isEEA,
-    this.checks,
+    this.bankName,
+    this.bic,
   });
 
   factory IbanvalidatorData.fromJson(Map<String, dynamic> json) => IbanvalidatorData(
@@ -118,9 +122,11 @@ class IbanvalidatorData {
       expectedCheckDigits: json['expectedCheckDigits'],
       isSEPA: json['isSEPA'],
       isQRIBAN: json['isQRIBAN'],
+      checks: json['checks'] != null ? IbanvalidatorDataChecks.fromJson(json['checks']) : null,
       isEU: json['isEU'],
       isEEA: json['isEEA'],
-      checks: json['checks'] != null ? IbanvalidatorDataChecks.fromJson(json['checks']) : null,
+      bankName: json['bankName'],
+      bic: json['bic'],
     );
 }
 
