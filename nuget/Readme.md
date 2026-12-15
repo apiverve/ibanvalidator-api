@@ -383,15 +383,17 @@ using (var apiClient = new IBANValidatorAPIClient("[YOUR_API_KEY]"))
     "expectedCheckDigits": "29",
     "isSEPA": true,
     "isQRIBAN": false,
-    "isEU": false,
-    "isEEA": false,
     "checks": {
       "country": true,
       "length": true,
       "format": true,
       "checksum": true,
       "nationalCheckDigits": null
-    }
+    },
+    "isEU": false,
+    "isEEA": false,
+    "bankName": "NATIONAL WESTMINSTER BANK PLC",
+    "bic": "NWBKGB2L"
   }
 }
 ```

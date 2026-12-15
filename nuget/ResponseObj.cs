@@ -83,14 +83,20 @@ namespace APIVerve.API.IBANValidator
         [JsonProperty("isQRIBAN")]
         public bool? IsQriban { get; set; }
 
+        [JsonProperty("checks")]
+        public Checks Checks { get; set; }
+
         [JsonProperty("isEU")]
         public bool? IsEu { get; set; }
 
         [JsonProperty("isEEA")]
         public bool? IsEea { get; set; }
 
-        [JsonProperty("checks")]
-        public Checks Checks { get; set; }
+        [JsonProperty("bankName")]
+        public string BankName { get; set; }
+
+        [JsonProperty("bic")]
+        public string Bic { get; set; }
     }
 
     public partial class Checks
